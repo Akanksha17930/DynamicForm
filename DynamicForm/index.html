@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Input Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Dynamic Input Form</h2>
+
+  <form id="dynamicForm">
+    <div id="inputContainer">
+      <div class="inputGroup">
+        <input type="text" name="field[]" placeholder="Enter value">
+        <button type="button" class="removeBtn">Remove</button>
+      </div>
+    </div>
+    <button type="button" id="addBtn">Add Field</button>
+    <button type="submit">Submit</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
